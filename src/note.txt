@@ -1,0 +1,8 @@
+git add .
+git commit -m "cac lan thay doi"
+git push
+git push origin master
+
+1. cau hinhf theo form nodejs
+2 cai sequenlize cli
+3 cai mysql
