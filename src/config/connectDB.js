@@ -1,12 +1,10 @@
-// import { Sequelize } from '@sequelize/core';
-// import { SqliteDialect } from '@sequelize/sqlite3';
-const {Sequelize} = require("sequelize");
+const { Sequelize } = require("sequelize");
 
-const sequelize = new Sequelize('benhvien','root',null, {
-    host: 'localhost',
-    dialect: 'mysql'
+const sequelize = new Sequelize('benhvien', 'root', null, {
+  host: 'localhost',
+  dialect: 'mysql',
+  logging: false
 });
-
 
 const connectDB = async () => {
   try {
@@ -14,11 +12,8 @@ const connectDB = async () => {
     console.log("Connection has been established successfully.");
   } catch (error) {
     console.error("Unable to connect to the database:", error);
-    process.exit(1); // dừng app nếu DB lỗi
+    process.exit(1);
   }
 };
 
-module.exports = connectDB;
-// export default connectDB;
-
-
+module.exports = connectDB; // export cả sequelize

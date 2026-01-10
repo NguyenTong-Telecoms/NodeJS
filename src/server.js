@@ -11,7 +11,7 @@ let app = express();
 //config app
 app.use(express.json()); //express moi khong can dong duoi
 // app.use(bodyParser.json());
-app.use(bodyParser.urlencoded({extended: true}))
+app.use(bodyParser.urlencoded({ extended: true }))
 
 viewEngine(app);
 initWebRoutes(app);
