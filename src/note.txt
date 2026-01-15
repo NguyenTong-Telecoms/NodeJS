@@ -6,3 +6,4 @@ git push origin master
 1. cau hinhf theo form nodejs
 2 cai sequenlize cli
 3 cai mysql
+4. npx sequelize-cli db:migrate

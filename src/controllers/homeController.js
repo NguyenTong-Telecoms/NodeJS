@@ -13,6 +13,9 @@ let getHomePage = async (req, res) => {
     }
 
 }
+let getCrud = (req, res) => {
+    return res.render('crud.ejs');
+}
 
 let getAboutPage = (req, res) => {
     return res.render('./test/about.ejs');
@@ -21,4 +24,5 @@ let getAboutPage = (req, res) => {
 module.exports = {
     getHomePage: getHomePage,
     getAboutPage: getAboutPage,
+    getCrud: getCrud,
 }
